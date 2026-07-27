@@ -1,0 +1,145 @@
+@font-face { font-family: "Izax"; src: url("Izax.ttf") format("truetype"); font-style: normal; font-weight: normal; }
+@font-face { font-family: "EFNLemon"; src: url("EFNLemon.ttf") format("truetype"); font-style: normal; font-weight: normal; }
+@font-face { font-family: "Chronicle"; src: url("Chronicle.ttf") format("truetype"); font-style: normal; font-weight: normal; }
+@font-face { font-family: "BonjourMonAmi"; src: url("BonjourMonAmi.ttf") format("truetype"); font-style: normal; font-weight: normal; }
+
+*{ margin: 0; padding: 0; 
+box-sizing: border-box;
+overflow: hidden;
+}
+body { 
+display: flex; 
+justify-content: center;
+align-items: center;
+width: 100%;
+height: 100vh;
+/* background-image: radial-gradient(circle, #8d8608 0%, #055160 100%); */
+}
+#zapoln{ color: rgb(116, 237, 65); z-index: 10;
+font-family: "Chronicle"; 
+}
+.glavntxt{ font-size: 30px !important;
+font-family: "BonjourMonAmi"; 
+}
+.glavntxt:hover{color: #bedef2;
+/* font-family: "Izax"; */
+}
+p{font-size: 24px !important;
+text-indent: 1.2rem;
+}
+.container-fluid{ display: block;
+padding-top: .3rem;
+}
+.container-fluid .main-video{ 
+display: none;
+}
+.container-fluid .main-video video{
+width: 100%;
+}    
+.container-fluid .video-list .vid video{
+margin-right: 3px;
+border: 1px dashed #b90d0d;
+border-radius: 15px;
+width: 80px;
+height: 58px;
+}
+.container-fluid .video-list .vid:hover{
+color: #eee; cursor: pointer;
+}
+.container-fluid .video-list .vid:active{
+color: #2980b9;
+}
+.btn{color: rgb(198, 230, 244); 
+/* margin-bottom: 5px; */
+}
+.btn:hover{color: greenyellow;}
+.hide{display: none; }
+.podps{
+font-size: 28px;
+font-family: 'BonjourMonAmi';
+letter-spacing: 4px;
+width: fit-content;
+width: auto;
+flex: 1;
+animation: 25s in-out infinite;
+}
+@keyframes in-out {
+    0% { color: lawngreen; letter-spacing: 4px; }
+    10% { color: rgb(122, 148, 243) }
+    20% { color: lightblue }
+    30% { color: orangered }
+    40% { color: lightgray }
+    50% { color: blue; letter-spacing: 9px; }
+    60% { color: lightgray }
+    70% { color: yellow }
+    80% { color: lightblue }
+    90% { color: orange }
+    100% { color: lawngreen; letter-spacing: 4px; }
+}
+.mx-auto{
+color: wheat;
+position: absolute; 
+bottom: 0;
+align-items: center;
+justify-content: center;
+align-self: stretch;
+}
+#myNav1, #myNav2, #myNav3, #myNav4, #myNav5{
+background-color: rgb(10, 1, 36);
+color: wheat;
+z-index: 2;
+}
+.overlay-content p{margin-right: 3.3rem;
+margin-left: 1rem;
+}
+.knpopis{
+font-size: 14px;
+padding: 3px;
+border-radius: 1rem;
+}
+.nav1 p{
+font-size: 24px !important;
+}
+.nav2 p{
+font-size: 1.1rem !important;
+}
+.nav3 p{
+font-size: .9rem !important;
+}
+.nav5{
+margin: 1rem 4rem 1rem 1rem;
+}
+.nav5 p{
+font-size: 1.5rem !important;
+}
+    
+img{
+height: 86vh;
+object-fit: contain;
+} 
+*{
+-webkit-user-select: none;
+-khtml-user-select: none;
+-moz-user-select: none;
+-ms-user-select: none;
+user-select: none;
+}
+.header2 .title{
+font-family: 'EFNLemon';
+}
+.fonpat{
+font-size: 28px;
+margin-left: 7rem;
+font-family: 'EFNLemon';
+animation: 15s fonp infinite;
+}
+@keyframes fonp {
+0% { color: lawngreen; opacity: 0;}
+35% { color: rgb(30, 120, 149); opacity: .4; }
+50% { color: rgb(223, 237, 150); opacity: .7; }
+65% { color: rgb(87, 59, 6); opacity: .5; }
+100% { color: lawngreen; opacity: 0;}
+}
+.kitknop{
+width: 10rem;
+}
