@@ -138,7 +138,7 @@ font-family: 'EFNLemon';
 }
 .fonpat{
 font-size: 28px;
-margin-left: 7rem;
+margin-left: 1rem;
 font-family: 'EFNLemon';
 animation: 15s fonp infinite;
 }
@@ -148,7 +148,4 @@ animation: 15s fonp infinite;
 50% { color: rgb(223, 237, 150); opacity: .7; }
 65% { color: rgb(87, 59, 6); opacity: .5; }
 100% { color: lawngreen; opacity: 0;}
-}
-.kitknop{
-width: 10rem;
 }
